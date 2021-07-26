@@ -8,4 +8,4 @@ Ahora es posible exportar los correos electrónicos OST a un archivo PST a su si
 6. Haga clic en la opción Filtros de mensajes.
 7. Continuar con el proceso de importación y exportación.
 
-
+https://www.kdetools.com/ost-to-pst-converter.html

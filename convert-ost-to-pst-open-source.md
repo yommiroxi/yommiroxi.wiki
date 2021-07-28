@@ -1,0 +1,4 @@
+KDETools OST to PST Converter for KDETools Tool permet aux utilisateurs de transférer tous les e-mails du fichier OST vers le fichier PST. Ce logiciel en ligne gratuit de conversion ost en pst illimité. Cela offre une capacité de version d'essai gratuite qui permet de restaurer les e-mails par dossier dans tous les formats. Son application pour convertir le fichier OST en fichier PST avec maintient toute la structure des dossiers et le formatage des e-mails, les propriétés vers, cc, bcc, l'heure, les sujets et les supports. Son outil de solution possède les meilleures fonctionnalités pour exporter le format Outlook ost vers pst - Office 365, OLM, Gmail, Live Exchange Server, Zimbra, PST, EML, MSG,
+ vCal, vCard, EMLX, MBOX et etc.
+
+[http://www.osttopst-converter.com/fr/convertir-ost-en-pst.html](http://www.osttopst-converter.com/fr/convertir-ost-en-pst.html)

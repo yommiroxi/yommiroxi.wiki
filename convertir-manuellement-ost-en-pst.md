@@ -1,0 +1,3 @@
+Pour la migration ost vers PST, les utilisateurs n'ont pas besoin d'installer Outlook. En outre, tous les utilisateurs peuvent voir les résultats d'ensemble de l'OST. L'outil en ligne de conversion ost en pst migrera plusieurs fichiers OST au format PST sans provoquer d'interruptions. Pendant une durée limitée, vous pouvez afficher trop peu d'e-mails gratuitement dans la version de démonstration gratuite. Cet outil pour enregistrer les fichiers OST dans de nombreux formats de fils tels que-PST, vCard, vCal, Gmail, Office 365, serveur d'échange en direct, zimbra, MBOX, EML, EMLX, NSF, HTML, PDF, OLM, etc. comme exporter les données EML directement vers Office 365.
+
+[https://www.kdetools.com/ost/fr/](https://www.kdetools.com/ost/fr/)

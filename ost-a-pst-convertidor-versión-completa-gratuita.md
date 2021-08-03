@@ -1,0 +1,4 @@
+Repare el archivo OST de MS Outlook y exporte el OST de MS Outlook a PST utilizando el software de versión completa gratuita ost to pst Converter. A través de este software gratuito de conversión de ost a pst, puede recuperar fácilmente todos los correos electrónicos y buzones de correo de archivos OST de MS Outlook existentes y luego importarlos al formato de archivo PST de Outlook, Office 365, vCard, vCal, Gmail, servidor de Exchange en vivo, Zimbra, MBOX, EML, EMLX, NSF, HTML, PDF, OLM, etc. Esta herramienta de conversión de Outlook OST a PST convierte adecuadamente Outlook OST a PST con toda la base de datos de buzones de correo de MS Outlook OST.
+
+
+****[https://www.kdetools.com/ost-to-pst-converter.html](https://www.kdetools.com/ost-to-pst-converter.html)****

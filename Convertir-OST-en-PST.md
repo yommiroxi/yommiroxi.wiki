@@ -1,0 +1,4 @@
+Bonne solution de l'outil de conversion MS Outlook OST du logiciel Vartika. En utilisant le logiciel de conversion ost en PST, vous pouvez récupérer de la perte de données Outlook stockées dans le fichier OST de données hors ligne en conservant toutes les propriétés de structure de données et de courrier électronique (telles que à, bcc, cc, objet, à partir de et date). Cet outil de solution pour convertir choisit les fichiers OST dans PST, Office 365, Gmail, Zimbra, Gmail, EML, EMLX, vCard, ICS, MSG, serveur Live Exchange, MBOX, etc. Avec son application, un moyen fonctionnel avancé d'exportation/conversion OST pour diviser ce fichier PST récupéré de grande taille en un fichier PST de petite taille jusqu'à 10 Go.
+
+
+[https://www.kdetools.com/ost/fr/](https://www.kdetools.com/ost/fr/)

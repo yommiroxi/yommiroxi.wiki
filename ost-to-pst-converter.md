@@ -1,3 +1,0 @@
-Through KDETools OST to PST Converter software you must convert these OST to PST files in order to access OST to PST Outlook format. The OST to PST Converter suite is the best programmer for converting OST to PST formats and migrating all emails, contents, calendars, and other items while maintaining the original mailbox and folder layout. It is the unique conversion solution for fix OST files and transfer OST to PST, Office 365, PST, vCard, vCal, Gmail, live Exchange sever, zimbra, MBOX, EML, EMLX, NSF, HTML, PDF, OLM, and etc.
-
-**[https://www.kdetools.com/ost-to-pst-converter.html](https://www.kdetools.com/ost-to-pst-converter.html)**
